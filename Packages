@@ -197,6 +197,25 @@ Description: Linux kernel headers for 5.10.263-cip76 on i386
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-5.10.275-cip80
+Source: linux-5.10.275-cip80
+Version: 5.10.275-cip80-1
+Architecture: i386
+Maintainer: live <live@JSP-Educa>
+Installed-Size: 49041
+Filename: debs/linux-headers-5.10.275-cip80_5.10.275-cip80-1_i386.deb
+Size: 7981788
+MD5sum: 06fed4bbbf967f30fe070385f07269e6
+SHA1: c5d727ab1b12461efb00999bc4025aa884266952
+SHA256: 25bcb0635fb6c717971ed5ef08bb7c9ce4cee38f487044900ea858016fe8adba
+Section: kernel
+Priority: optional
+Homepage: https://www.kernel.org/
+Description: Linux kernel headers for 5.10.275-cip80 on i386
+ This package provides kernel header files for 5.10.275-cip80 on i386
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-image-5.10.263-cip76
 Source: linux-5.10.263-cip76
 Version: 5.10.263-cip76-1
@@ -214,6 +233,24 @@ Homepage: https://www.kernel.org/
 Description: Linux kernel, version 5.10.263-cip76
  This package contains the Linux kernel, modules and corresponding other
  files, version: 5.10.263-cip76.
+
+Package: linux-image-5.10.275-cip80
+Source: linux-5.10.275-cip80
+Version: 5.10.275-cip80-1
+Architecture: i386
+Maintainer: live <live@JSP-Educa>
+Installed-Size: 171877
+Filename: debs/linux-image-5.10.275-cip80_5.10.275-cip80-1_i386.deb
+Size: 47693880
+MD5sum: f03c884eb05ae225c5c0bb5768d7e343
+SHA1: c1e2921c135bbff74e57ba4c347889a7c4ff6f09
+SHA256: 96ec18453236292772ca7cfdaa3f137009222d5cf96927f501fed62db82f64ba
+Section: kernel
+Priority: optional
+Homepage: https://www.kernel.org/
+Description: Linux kernel, version 5.10.275-cip80
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 5.10.275-cip80.
 
 Package: yt-player
 Version: 1.1
