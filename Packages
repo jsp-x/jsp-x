@@ -1,3 +1,183 @@
+Package: jsp-audio
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, sox, libsox-fmt-all, ffmpeg, alsa-utils
+Filename: debs/jsp-audio_1.1_all.deb
+Size: 54540
+MD5sum: 7b808c5df12116f88b22ea71d58407e2
+SHA1: 40e60964d3c65f6607a779fc1971cba771cbb7d3
+SHA256: 4a735e0ba341a953cd6fdce0c1503c80c88a7496fc8ef33c40a1ac32b42e02a7
+Section: sound
+Priority: optional
+Description: Lightweight audio editor
+ Lightweight audio editor optimized for lightweight desktop environments.
+ Supports in-RAM waveform editing, SoX effects, and multi-format
+ export via FFmpeg.
+
+Package: jsp-browser
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-webkit2-4.0
+Filename: debs/jsp-browser_1.1_all.deb
+Size: 19316
+MD5sum: fd6346df5f0c87c20ac4b502e8b70589
+SHA1: ae7c651a59e39b2799d72dcd1b9ae484b735fb4a
+SHA256: b0abc77880e73878de9998bfb5de8ee87d1abc7b8cc1ca2e7d322705c660263c
+Section: web
+Priority: optional
+Description: Minimalist and lightweight web browser
+ Ultra-lightweight web browser based on Python 3 and WebKit2GTK,
+ designed to maximize performance and minimize RAM usage. Includes
+ a JavaScript toggle and internationalization.
+
+Package: jsp-conversor
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-gi, gir1.2-gtk-3.0, zenity, imagemagick, ffmpeg, libmp3lame0
+Filename: debs/jsp-conversor_1.1_all.deb
+Size: 36848
+MD5sum: 5223f8248dc54e24d3a5251a9f3236d4
+SHA1: eee811387fa7c1b3914489396e96e2630ddfd789
+SHA256: 814668f49a971e36a42757c6de9f86fb0f7ae4bf68f57af0c76b8abcc3fbc857
+Section: utils
+Priority: optional
+Description: Multilingual image, audio, and video converter
+ Graphical launcher and batch conversion scripts for images,
+ audio, and video using Zenity, ImageMagick, and FFmpeg.
+
+Package: jsp-dv
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, dvgrab, ffmpeg, mpv, zenity
+Filename: debs/jsp-dv_1.1_all.deb
+Size: 19720
+MD5sum: 1ea99e569ba52c9bbe114329b4fbe738
+SHA1: 0151720971fb681e189e2ed4efecdb8b907a49bd
+SHA256: f386d3fb1a81c76d9845d5148e77983039e9cf02cadfdd0763fd1cbc5103ddb0
+Section: video
+Priority: optional
+Description: JSP DV - MiniDV Tape Capture & Auto MP4 Converter
+ Suite de captura de cinta MiniDV vía FireWire y conversor automático a MP4 con interfaz gráfica liviana en Tkinter.
+
+Package: jsp-music
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, mpv, zenity, ffmpeg
+Filename: debs/jsp-music_1.1_all.deb
+Size: 15152
+MD5sum: 093a66d30ba60cfbc4a80884bf42914f
+SHA1: 96f5df9764ab98b562e24d24b269f7a972ccd074
+SHA256: 5fe8ad97eb3a0779399160adb9f152834d1d8ec00ba5a753464c14b71f2f4442
+Section: sound
+Priority: optional
+Description: Minimalist audio player
+ Lightweight Tkinter and mpv audio player featuring real-time
+ waveform display, 5-band equalizer, playlist management, and
+ multi-language support.
+
+Package: jsp-paint
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, zenity, fonts-dejavu-core
+Filename: debs/jsp-paint_1.1_all.deb
+Size: 79412
+MD5sum: dfbc3a61bc563f5ddf574e7f8878bec3
+SHA1: 0967292f89ace7259fd2a0bdbe32a0be06268414
+SHA256: 6b23b2964131bac4776493a53072ecf1c3d743929a76d34a619a400dfe074fd6
+Section: graphics
+Priority: optional
+Description: JSP-X Image Editor
+ Minimalist image editor written in Python 3 for GNU/Linux Debian/Devuan,
+ featuring layers, gradients, selections, filters, grid, ruler, and
+ automatic multi-language translation.
+
+Package: jsp-player
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, mpv, zenity
+Filename: debs/jsp-player_1.1_all.deb
+Size: 32900
+MD5sum: 267f20a19cf0796321f6af9768b4596b
+SHA1: 364d0b7e4f9d377db78bfe98a15b0d19a545c6ec
+SHA256: 0d15dec72ff1e032484a08299e0503d5aea0086f9335e7bfd8ccbe22c21479cb
+Section: video
+Priority: optional
+Description: Minimalist video player
+ Lightweight Tkinter and mpv video player with a single bottom
+ control bar, seek timeline, pop-up volume slider, audio and
+ subtitle track selection, and fullscreen support.
+
+Package: jsp-recorder
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, ffmpeg, imagemagick, alsa-utils
+Filename: debs/jsp-recorder_1.1_all.deb
+Size: 7640
+MD5sum: 712c70f1eae708919bd52c8a7821de8a
+SHA1: 8f13e6b8284d8b7aa53318a5070ae41bf4622485
+SHA256: 87e51ff6651d153cce613269ef8162368fada549a4f764140954376f9f0f9148
+Section: video
+Priority: optional
+Description: JSP-X Screen Recorder
+ Lightweight screen recorder for GNU/Linux supporting full-screen
+ and custom region capture, configurable frame rates, and ALSA
+ microphone audio recording via FFmpeg.
+
+Package: jsp-vector
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, zenity
+Filename: debs/jsp-vector_1.1_all.deb
+Size: 32972
+MD5sum: 9ebf0898c14c38e79c15b283cd16c165
+SHA1: e61a9d33b082a18d6b75c31588050650d7d8126f
+SHA256: 0421e72d4907d3b8392a626dc363e7deac58661ed8913b7c53b822cc2db26726
+Section: graphics
+Priority: optional
+Description: Minimalist vector graphics editor.
+ Lightweight SVG vector editor with Tkinter and Python 3.
+
+Package: jsp-video
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, ffmpeg, zenity, mpv
+Filename: debs/jsp-video_1.1_all.deb
+Size: 101004
+MD5sum: a7beb2e4bf411d151aa2f6aca6510d5b
+SHA1: b2aaaf89952760025bc21f1bd9fa603e62f429b6
+SHA256: b622cbd854d7483bbe008910c92a9f53c7a397048df71f16e9f9607e5f5f9794
+Section: video
+Priority: optional
+Description: JSP-X Video - Lightweight Video Editor
+ Lightweight video editor and cutter with a timeline and thumbnails.
+ Supports precise editing, rotation, joining, and audio extraction via FFmpeg and MPV.
+
+Package: jsp-visor
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pil, python3-pil.imagetk, zenity, imagemagick, cups-client
+Filename: debs/jsp-visor_1.1_all.deb
+Size: 32168
+MD5sum: ca0bcf7342603eb3c0c67fdfcb999d8e
+SHA1: dad34cb8765d044d8d45b0501919a955ede9f995
+SHA256: 14fd23098a25b32fe64769d010750e85bbcac893a5c91d6021e5c89f9922e0bb
+Section: graphics
+Priority: optional
+Description: Lightweight image viewer and editor for GNU/Linux
+ Fast image viewer featuring a thumbnail bar, cropping,
+ rotation, resizing, direct printing, and multi-language support.
+
 Package: linux-headers-5.10.263-cip76
 Source: linux-5.10.263-cip76
 Version: 5.10.263-cip76-1
@@ -34,4 +214,19 @@ Homepage: https://www.kernel.org/
 Description: Linux kernel, version 5.10.263-cip76
  This package contains the Linux kernel, modules and corresponding other
  files, version: 5.10.263-cip76.
+
+Package: yt-player
+Version: 1.1
+Architecture: all
+Maintainer: JorgeSP <jsp-x@tutamail.com>
+Depends: python3, python3-tk, python3-pip, mpv, yt-dlp, curl, ca-certificates
+Filename: debs/yt-player_1.1_all.deb
+Size: 24728
+MD5sum: b8178e24b03bfa502e34c00b3221d827
+SHA1: ccb7fe72b1853f2285206f35f5a66d2631e83613
+SHA256: e62788957a43604d8fa6c3a565bc610b4cb970ab5012649694a68e456cd5f848
+Section: utils
+Priority: optional
+Description: Visor ligero de YouTube con Tkinter, MPV y QuickJS
+ Interfaz gráfica para buscar y reproducir vídeos y audio de YouTube.
 
